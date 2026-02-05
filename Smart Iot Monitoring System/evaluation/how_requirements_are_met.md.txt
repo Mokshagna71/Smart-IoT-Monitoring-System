@@ -1,0 +1,10 @@
+## Evaluation Mapping
+
+### IoT Architecture Understanding
+Implemented sensor → gateway → cloud model
+
+### Practical Feasibility
+Uses low-cost sensors and ESP32
+
+### Edge–Cloud Logic
+Threshold decision at ESP32 and visualization at cloud

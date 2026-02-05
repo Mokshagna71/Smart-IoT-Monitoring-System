@@ -1,0 +1,6 @@
+{
+  "soil_moisture": 32,
+  "temperature": 35,
+  "status": "Irrigation ON",
+  "timestamp": "2026-02-05 11:00:00"
+}

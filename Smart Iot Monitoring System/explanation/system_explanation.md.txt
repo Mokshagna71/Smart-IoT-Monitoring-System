@@ -1,0 +1,5 @@
+## System Architecture Explanation
+
+The system uses sensors to collect soil moisture and temperature data.
+ESP32 acts as a gateway that sends data to the cloud using WiFi.
+The cloud stores and visualizes the data and generates alerts.

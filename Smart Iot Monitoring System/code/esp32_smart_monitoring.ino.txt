@@ -1,0 +1,19 @@
+int soilPin = A0;
+int relayPin = 5;
+
+void setup() {
+  pinMode(relayPin, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  int soilValue = analogRead(soilPin);
+
+  if (soilValue < 400) {
+    digitalWrite(relayPin, HIGH); // Pump ON
+  } else {
+    digitalWrite(relayPin, LOW);  // Pump OFF
+  }
+
+  delay(2000);
+}
